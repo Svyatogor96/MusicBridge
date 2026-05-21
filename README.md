@@ -44,6 +44,18 @@ cd backend
 go test ./...
 ```
 
+## CI/CD (GitHub Actions)
+
+Пайплайны в [.github/workflows/](.github/workflows/):
+
+| Workflow | Когда запускается |
+|----------|-------------------|
+| `ci.yml` | Push / PR в `master` или `main` — тесты Go и Flutter |
+| `build-backend.yml` | Push в `master`/`main` при изменениях в `backend/` — сборка Docker |
+| `release.yml` | Тег `v*` (например `v1.0.0`) — APK, Web, GitHub Release |
+
+Релиз: `git tag v1.0.0 && git push origin v1.0.0`
+
 ## Лицензия
 
 MIT

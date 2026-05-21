@@ -1,0 +1,12 @@
+# Обновление зависимостей Actions и Go-модулей
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+
+  - package-ecosystem: gomod
+    directory: /backend
+    schedule:
+      interval: weekly
